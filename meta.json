@@ -1,18 +1,40 @@
 {
   "version": 1,
-  "generated_at": "2026-10-27T12:19:03.178Z",
-  "commit": "e04c3f3de3cd82a78030ac19d4bdd48f5ac56c41",
+  "generated_at": "2026-12-25T09:51:44.656Z",
+  "commit": "c1ddbe3197cc72b9c9170e6523b8037149e5ac65",
   "site": {
     "title": "K-BLACK",
     "base": "https://k-black.top/",
     "description": "K-Black 个人主页"
   },
   "counts": {
-    "articles": 17,
-    "tags": 62,
+    "articles": 18,
+    "tags": 65,
     "pages": 4
   },
   "articles": [
+    {
+      "slug": "endfield-redesign-spa-cdn",
+      "title": "把首页改成终末地风格，顺便把打在一起的几套运行时拆了",
+      "date": "2026-12-25T17:45:45+08:00",
+      "updated": null,
+      "tags": [
+        "前端",
+        "终末地",
+        "Cloudflare Pages",
+        "CDN",
+        "架构"
+      ],
+      "categories": [
+        "技术笔记"
+      ],
+      "summary": "花了一轮时间把博客改成了终末地那种工业图纸风，顺手抄了 Strata 的正文缓存逻辑，拆了之前互相抢 DOM 的旧代码。这次改版全程拉上了 Kimi K3.2Flash 一起写，中间翻车好几次，记录一下。",
+      "url": "/posts/endfield-redesign-spa-cdn/",
+      "reading_minutes": 7,
+      "words": 2854,
+      "cover": null,
+      "hash": "940addb3575ae66c"
+    },
     {
       "slug": "rebuild-without-hugo",
       "title": "拆掉 Hugo 之后",
@@ -433,6 +455,12 @@
       "url": "/tags/编译/"
     },
     {
+      "name": "架构",
+      "slug": "架构",
+      "count": 2,
+      "url": "/tags/架构/"
+    },
+    {
       "name": "脚本",
       "slug": "脚本",
       "count": 2,
@@ -443,6 +471,12 @@
       "slug": "站点",
       "count": 2,
       "url": "/tags/站点/"
+    },
+    {
+      "name": "Cloudflare Pages",
+      "slug": "cloudflare-pages",
+      "count": 2,
+      "url": "/tags/cloudflare-pages/"
     },
     {
       "name": "Hugo",
@@ -473,12 +507,6 @@
       "slug": "复盘",
       "count": 1,
       "url": "/tags/复盘/"
-    },
-    {
-      "name": "架构",
-      "slug": "架构",
-      "count": 1,
-      "url": "/tags/架构/"
     },
     {
       "name": "精简内核",
@@ -515,6 +543,12 @@
       "slug": "链接",
       "count": 1,
       "url": "/tags/链接/"
+    },
+    {
+      "name": "前端",
+      "slug": "前端",
+      "count": 1,
+      "url": "/tags/前端/"
     },
     {
       "name": "软件管理",
@@ -565,6 +599,12 @@
       "url": "/tags/账号/"
     },
     {
+      "name": "终末地",
+      "slug": "终末地",
+      "count": 1,
+      "url": "/tags/终末地/"
+    },
+    {
       "name": "自动化",
       "slug": "自动化",
       "count": 1,
@@ -595,16 +635,16 @@
       "url": "/tags/bore/"
     },
     {
+      "name": "CDN",
+      "slug": "cdn",
+      "count": 1,
+      "url": "/tags/cdn/"
+    },
+    {
       "name": "CI",
       "slug": "ci",
       "count": 1,
       "url": "/tags/ci/"
-    },
-    {
-      "name": "Cloudflare Pages",
-      "slug": "cloudflare-pages",
-      "count": 1,
-      "url": "/tags/cloudflare-pages/"
     },
     {
       "name": "Docker",
