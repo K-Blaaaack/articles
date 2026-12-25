@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T10:01:00.036Z",
-  "commit": "25bb3812b7ef19a4f28e692371dcb1aa0c7462e0",
+  "generated_at": "2026-12-25T10:02:13.780Z",
+  "commit": "cdd39f4d6af3e4b36d73b930bf399538c878083c",
   "site": {
     "title": "K-BLACK",
     "base": "https://k-black.top/",
@@ -15,7 +15,7 @@
   "articles": [
     {
       "slug": "endfield-redesign-spa-cdn",
-      "title": "把首页改成终末地风格，顺便把打在一起的几套运行时拆了",
+      "title": "把站点改成终末地风格，顺便把上次的运行时重写了一遍",
       "date": "2026-12-25T17:45:45+08:00",
       "updated": null,
       "tags": [
@@ -23,17 +23,18 @@
         "终末地",
         "Cloudflare Pages",
         "CDN",
-        "架构"
+        "架构",
+        "运行时"
       ],
       "categories": [
         "技术笔记"
       ],
-      "summary": "花了一轮时间把博客改成了终末地那种工业图纸风，顺手抄了 Strata 的正文缓存逻辑，拆了之前互相抢 DOM 的旧代码。这次改版全程拉上了 Kimi K3.2Flash 一起写，中间翻车好几次，记录一下。",
+      "summary": "接上回拆掉 Hugo 之后的那套架构，这次把博客外观换成终末地的工业图纸风，正文缓存借鉴了 Strata，顺带把互相抢 DOM 的旧运行时代码全拆了。开发主力是 Kimi K3.2Flash，中间翻过几次车。",
       "url": "/posts/endfield-redesign-spa-cdn/",
-      "reading_minutes": 7,
-      "words": 2853,
+      "reading_minutes": 6,
+      "words": 2509,
       "cover": null,
-      "hash": "4f9dba3b8af466e7"
+      "hash": "52d2bab688d34ed8"
     },
     {
       "slug": "rebuild-without-hugo",
@@ -467,6 +468,12 @@
       "url": "/tags/脚本/"
     },
     {
+      "name": "运行时",
+      "slug": "运行时",
+      "count": 2,
+      "url": "/tags/运行时/"
+    },
+    {
       "name": "站点",
       "slug": "站点",
       "count": 2,
@@ -585,12 +592,6 @@
       "slug": "游戏启动器",
       "count": 1,
       "url": "/tags/游戏启动器/"
-    },
-    {
-      "name": "运行时",
-      "slug": "运行时",
-      "count": 1,
-      "url": "/tags/运行时/"
     },
     {
       "name": "账号",
