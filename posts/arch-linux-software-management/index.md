@@ -9,9 +9,9 @@ summary: "Arch Linux 下通过 AUR、Chaotic-AUR、Flatpak、debtap 和 distrobo
 
 ## 概述
 
-Arch 官方仓库只提供最核心、最纯净的软件，默认看起来软件很少。
+Arch 官方仓库只收上游原版包，软件数量不算多。
 
-但把 AUR、Chaotic-AUR、Flatpak 和容器都接上，能装的软件就多得多了。
+把 AUR、Chaotic-AUR、Flatpak 和容器都接上之后，日常能装的东西就多很多了。
 
 ## AUR
 
@@ -117,8 +117,6 @@ sudo apt install ./xxx.deb
 
 ## 总结
 
-Arch 官方仓库把自由、纯净、可控放在第一位，代价是默认能装的东西少。
+官方仓库的包比较干净，追新也快，光靠它装不全日常用的软件。
 
-AUR 打底，Chaotic-AUR 省掉本地编译，Flatpak 补桌面软件，`.deb` / `.rpm` 走 debtap 或 distrobox。
-
-这么一套下来，我确实没再为装软件发过愁。
+我一般先用 `pacman` 搜官方源，搜不到再去 AUR；嫌编译慢就找 Chaotic-AUR 的预编译包，桌面软件用 Flatpak 补几个，遇到只有 `.deb` 或 `.rpm` 的就用 debtap 转一下，转不了的丢进 distrobox 里装。这套流程用下来，装软件基本没再卡过。

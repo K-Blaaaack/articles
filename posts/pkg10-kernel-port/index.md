@@ -1,10 +1,10 @@
 ---
-title: "PKG10 (OnePlus Ace 5) 主线内核移植 — 笔记"
+title: "PKG10 (OnePlus Ace 5) 主线内核移植 - 笔记"
 date: "2026-08-05T04:00:00+08:00"
 draft: false
 tags: ["内核", "移植", "OnePlus", "Kernel", "Linux"]
 categories: ["技术笔记"]
-summary: "OnePlus Ace 5 (PKG110) 主线内核移植笔记：目标启动 → 屏幕 → 触控。每日持续更新。"
+summary: "OnePlus Ace 5 (PKG110) 主线内核移植笔记：从内核启动做到屏幕和触控。每日持续更新。"
 ---
 
 更新时间: 2026-08-05 04:00（每日持续更新）
@@ -18,13 +18,13 @@ summary: "OnePlus Ace 5 (PKG110) 主线内核移植笔记：目标启动 → 屏
 |---|---|---|
 | 内核 (主线) | Linux 7.1.6 stable (tarball) | SHA256 `995dd7188d924662b94b48fd6fb783587267590e5b8bb33dade2c771e7d855c1` |
 | 内核源码 | `/home/kb/pkg110_kernel_project/linux-7.1.6/` (本地修改) | 修改见下 |
-| 设备树 | `arch/arm64/boot/dts/qcom/sm8650-oneplus-giulia.dts` | 2026-08-05 02:20 最后修改 |
+| 设备树 | `arch/arm64/boot/dts/qcom/sm8650-oneplus-giulia.dts` | 2026-08-05 02:20 末次修改 |
 | 面板驱动 | `drivers/gpu/drm/panel/panel-boe-aa577.c` | 2026-08-05 01:38 (初始版) |
 | 调试代码 | `arch/arm64/kernel/early_marker.c` (调试用) | 2026-08-05 03:23 |
 | config fragment | `arch/arm64/configs/giulia.config` | 含 VA_BITS=39/KASLR 实验残留 |
 | 参考仓库 (vendor) | OnePlusOSS/android_kernel_modules_and_devicetree_oneplus_sm8650, 分支 `oneplus/sm8650_v_15.0.0_oneplus_ace5` | commit `b34aec49` (PKG110_15.0.0.860(CN01), QCOM TAG ...017.100) |
 
-注: 内核 git commit hash 未获取（无网络访问 git.kernel.org），用 tarball SHA256 作指纹。升级内核版本前先记录指纹。
+注: 没连上 git.kernel.org，内核的 git commit hash 拿不到，先用 tarball SHA256 记指纹。后面升级内核版本前，记得先把指纹记下来。
 
 ## 设备/Bootloader 信息
 | 项 | 值 | 来源 |
@@ -71,6 +71,8 @@ summary: "OnePlus Ace 5 (PKG110) 主线内核移植笔记：目标启动 → 屏
 | EXP019 | VA_BITS 52→39 (对齐 GKI) | config | 回 fastboot → 排除 |
 | EXP020 | **__primary_switched 开头** SMC SYSTEM_OFF 探针 | head.S | **已编译待测** (`out/giulia_boot_exp20.img`) |
 
+前面 EXP001 到 EXP007 全被 fastboot boot 的假 OKAY 带偏了，刷进去看着回 OKAY，其实内核根本没跑。直到 EXP007 拿 KSU 内核对照、EXP008 给 KSU 镜像塞 45MB padding 能正常开机，才确认得走 flash 路径。后面靠 SMC SYSTEM_OFF 探针往启动早期一点点挪，EXP016 在 start_kernel 没关机，EXP017 挪到 head.S 的 primary_entry 就关机了，范围这才缩到汇编早期这段。
+
 ## 启动执行流程图 (当前定位)
 ```
 Bootloader (flash 启动路径, 不执行 fastboot boot 内存加载)
@@ -109,9 +111,9 @@ setup_arch → ... → initramfs ─ (未到达)
 4. 恢复生产配置: 移除 head.S/early_marker 调试代码, VA_BITS 决定最终值
 
 ## 构建产物 (out/)
-- `giulia_boot.img` / `giulia_init_boot.img` / `giulia_vendor_boot.img` — v4 三镜像 (主测试)
+- `giulia_boot.img` / `giulia_init_boot.img` / `giulia_vendor_boot.img`（v4 三镜像，主测试用）
 - 实验变体: `*_nokaslr` `*_va39` `*_h1` `*_marker` `*_sd` `*_gz` `*_v2` `ksu_*` (对照)
-- `stock/` — 原厂 KSU 三镜像备份 (**设备当前状态**)
-- `firmware/` — kiwi(WCN7850)/lanai/GPU zap (已提取)
+- `stock/`：原厂 KSU 三镜像备份（**设备当前状态**，刷挂了靠它救回来）
+- `firmware/`：kiwi(WCN7850)/lanai/GPU zap (已提取)
 - 测试流程: flash 三镜像 → reboot → 观察 (关机/adb/fastboot) → 恢复 stock 三镜像
 - 恢复命令: `fastboot flash boot/init_boot/vendor_boot out/stock/stock_*.img`
