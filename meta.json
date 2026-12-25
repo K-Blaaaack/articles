@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T09:51:44.656Z",
-  "commit": "c1ddbe3197cc72b9c9170e6523b8037149e5ac65",
+  "generated_at": "2026-12-25T10:01:00.036Z",
+  "commit": "25bb3812b7ef19a4f28e692371dcb1aa0c7462e0",
   "site": {
     "title": "K-BLACK",
     "base": "https://k-black.top/",
@@ -31,9 +31,9 @@
       "summary": "花了一轮时间把博客改成了终末地那种工业图纸风，顺手抄了 Strata 的正文缓存逻辑，拆了之前互相抢 DOM 的旧代码。这次改版全程拉上了 Kimi K3.2Flash 一起写，中间翻车好几次，记录一下。",
       "url": "/posts/endfield-redesign-spa-cdn/",
       "reading_minutes": 7,
-      "words": 2854,
+      "words": 2853,
       "cover": null,
-      "hash": "940addb3575ae66c"
+      "hash": "4f9dba3b8af466e7"
     },
     {
       "slug": "rebuild-without-hugo",
