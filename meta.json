@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T10:02:13.780Z",
-  "commit": "cdd39f4d6af3e4b36d73b930bf399538c878083c",
+  "generated_at": "2026-12-25T10:16:16.467Z",
+  "commit": "61689a122016e02fb2c4cc2b40fc027230451a03",
   "site": {
     "title": "K-BLACK",
     "base": "https://k-black.top/",
@@ -52,12 +52,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "发文章太麻烦，是我拆掉 Hugo 的唯一原因。把内容挪进独立仓库、站点改成运行时拉取，最后变成写 md + push 就完事。中间我做错了两版。",
+      "summary": "发文章太麻烦，是我拆掉 Hugo 的唯一原因。把内容挪进独立仓库、站点改成运行时拉取，现在写 md + push 就完事。中间我做错了两版。",
       "url": "/posts/rebuild-without-hugo/",
       "reading_minutes": 2,
-      "words": 979,
+      "words": 962,
       "cover": null,
-      "hash": "41a708a34e989b9d"
+      "hash": "57f611d8f5991908"
     },
     {
       "slug": "hyps-hub",
@@ -75,12 +75,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "Hyps 是一个 Bash 脚本集合。做 GUI 最大的风险，是把上游的配置、组件和 Git 工作区搅乱。这篇文章讲 Hyps Hub 怎么做隔离与适配，独立克隆组件、注入四个目录变量、所有调用走参数数组、更新只做 ff-only，以及为什么「不实现」也是一种交付。",
+      "summary": "Hyps 本身是一套 Bash 脚本。给它写 GUI 最怕把上游的配置、组件和 Git 工作区搅乱。这篇记录 Hyps Hub 怎么隔离运行环境，组件单独克隆、注入四个目录变量、所有调用走参数数组、更新只准 ff-only，顺便聊聊为什么有些功能我故意不做。",
       "url": "/posts/hyps-hub/",
-      "reading_minutes": 8,
-      "words": 3263,
+      "reading_minutes": 9,
+      "words": 3493,
       "cover": null,
-      "hash": "3e2ab2657079b6e4"
+      "hash": "84d7336ddcd26df1"
     },
     {
       "slug": "ai-dev-brief",
@@ -96,12 +96,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "一次 98 分钟的桌面客户端开发记录。8,653 字任务书定死边界，之后 22 条共 454 字的短句做验收。22 条里 16 条在抠界面和文案，没有一条改架构，返工全发生在像素层面。这篇拆任务书里真正起作用的九条约束，以及哪些事任务书管不到。",
+      "summary": "一次 98 分钟的桌面客户端开发复盘。先拿 8,653 字任务书定死边界，之后只用 22 条共 454 字的短句做验收，其中 16 条在抠界面和文案，没有一条动架构，返工全落在像素层面。聊聊任务书里真正起作用的九条约束，以及哪些事它管不到。",
       "url": "/posts/ai-dev-brief/",
       "reading_minutes": 6,
-      "words": 2388,
+      "words": 2489,
       "cover": null,
-      "hash": "d419130ad9de7343"
+      "hash": "17f3b1b0d0356746"
     },
     {
       "slug": "kernel-autobuild-pipeline",
@@ -119,12 +119,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "把「每次人工同步源码 + 编译内核」变成「定时任务自动跑」：1Panel 计划任务触发 → 检查上游版本 → 下载验签 → 重放式合并 PKGBUILD → 容器内编译 → 产物校验 → 推配方到 GitHub 并发 Release → 微信通知。全链路逐脚本拆解。",
+      "summary": "把每次人工同步源码、编译内核的活交给定时任务自动跑。1Panel 计划任务触发，检查上游版本、下载验签、重放式合并 PKGBUILD、容器内编译、产物校验，再把配方推上 GitHub 发 Release，再发微信通知。按服务器上的实际脚本过一遍全链路。",
       "url": "/posts/kernel-autobuild-pipeline/",
-      "reading_minutes": 8,
-      "words": 3107,
+      "reading_minutes": 10,
+      "words": 3898,
       "cover": null,
-      "hash": "0fd2d23c874f8859"
+      "hash": "82d1f3e2cbfc343b"
     },
     {
       "slug": "t480-custom-kernel",
@@ -143,12 +143,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "ThinkPad T480 的定制精简内核：按 T480 实际用途裁剪（非官方通用内核），本次换用 CachyOS 官方配方重编，并修正了早期精简时误裁 NAT 模块导致透明代理不可用的问题。附 docker -it 卡死大坑。",
+      "summary": "ThinkPad T480 用的定制精简内核，按这台机器的实际用途裁剪，换用 CachyOS 官方配方重编后把早先误裁的 NAT 模块补了回来，透明代理恢复可用。附 docker -it 卡死大坑。",
       "url": "/posts/t480-custom-kernel/",
-      "reading_minutes": 4,
-      "words": 1725,
+      "reading_minutes": 5,
+      "words": 1968,
       "cover": null,
-      "hash": "ba1011fa5d8c1526"
+      "hash": "278bced37fcd09c3"
     },
     {
       "slug": "custom-cachyos-kernel",
@@ -166,12 +166,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "基于 CachyOS 官方内核源码自编译专属内核：BORE + Clang ThinLTO + x86-64-v3 + 关闭 Intel 无线 LAR。附定制清单、实现方式、构建流程、踩坑记录与部署回退方案。",
+      "summary": "基于 CachyOS 官方内核源码自编译专属内核，组合 BORE + Clang ThinLTO + x86-64-v3，并关掉 Intel 无线 LAR。记录定制清单、构建流程、踩坑记录与部署回退方法。",
       "url": "/posts/custom-cachyos-kernel/",
-      "reading_minutes": 6,
-      "words": 2425,
+      "reading_minutes": 8,
+      "words": 3190,
       "cover": null,
-      "hash": "25902b724fe42e2a"
+      "hash": "456ea164d1262092"
     },
     {
       "slug": "homevpn",
@@ -190,12 +190,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "用一台广州云服务器做 OpenVPN 枢纽，把家里的机器、本地主力机和随行的 ThinkPad 组进同一张网，并用一个 bash 脚本实现 local / home / gzhou 三地出口一键切换。",
+      "summary": "用一台广州云服务器做 OpenVPN 枢纽，把家里的机器、本地主力机和随行的 ThinkPad 组进同一张网，再用一个自己写的 bash 脚本切换 local、home、gzhou 三地出口。",
       "url": "/posts/homevpn/",
-      "reading_minutes": 6,
-      "words": 2269,
+      "reading_minutes": 7,
+      "words": 2625,
       "cover": null,
-      "hash": "2369aa61abdd84ef"
+      "hash": "924da314b11430e0"
     },
     {
       "slug": "open-road-scope",
@@ -214,12 +214,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "OpenRoadScope 是一个基于 OBD-II（ELM327）的开源跨平台行车数据可视化软件：Python sidecar 采集、Electron 主进程托管、Vue 3 自定义仪表盘，支持故障诊断、中英文、深浅主题与多平台发行。",
+      "summary": "OpenRoadScope 是一个基于 OBD-II（ELM327）的开源跨平台行车数据可视化软件，包含 Python sidecar 采集、Electron 主进程托管和 Vue 3 自定义仪表盘，支持故障诊断、中英文、深浅主题与多平台发行。",
       "url": "/posts/open-road-scope/",
       "reading_minutes": 5,
-      "words": 1896,
+      "words": 2086,
       "cover": null,
-      "hash": "492150477791b497"
+      "hash": "019abafd52d41237"
     },
     {
       "slug": "poweredge-r730-fanctl",
@@ -238,16 +238,16 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "基于 ipmitool/IPMI raw 命令的 R730 风扇手动控制脚本，支持百分比调速、中英双语、Ctrl+C 自动恢复，附完整源码与下载。",
+      "summary": "用 ipmitool 的 raw 命令接管 R730 风扇转速，按百分比调速，Ctrl+C 中断时自动交还给 iDRAC，附 fanctl.sh 完整源码。",
       "url": "/posts/poweredge-r730-fanctl/",
-      "reading_minutes": 3,
-      "words": 1206,
+      "reading_minutes": 4,
+      "words": 1707,
       "cover": null,
-      "hash": "832f8118b2bf63a2"
+      "hash": "262b835a92a9fd05"
     },
     {
       "slug": "pkg10-kernel-port",
-      "title": "PKG10 (OnePlus Ace 5) 主线内核移植 — 笔记",
+      "title": "PKG10 (OnePlus Ace 5) 主线内核移植 - 笔记",
       "date": "2026-08-05T04:00:00+08:00",
       "updated": null,
       "tags": [
@@ -260,12 +260,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "OnePlus Ace 5 (PKG110) 主线内核移植笔记：目标启动 → 屏幕 → 触控。每日持续更新。",
+      "summary": "OnePlus Ace 5 (PKG110) 主线内核移植笔记：从内核启动做到屏幕和触控。每日持续更新。",
       "url": "/posts/pkg10-kernel-port/",
       "reading_minutes": 2,
-      "words": 872,
+      "words": 994,
       "cover": null,
-      "hash": "00dbb40508af140b"
+      "hash": "3525a99eb15c2678"
     },
     {
       "slug": "ba-account-recovery",
@@ -279,12 +279,12 @@
       "categories": [
         "技术笔记"
       ],
-      "summary": "蔚蓝档案日服账号丢失后的申诉流程与日文邮件模板。",
+      "summary": "蔚蓝档案日服账号丢失后的申诉流程，附一份改改就能直接用的日文邮件模板。",
       "url": "/posts/ba-account-recovery/",
       "reading_minutes": 3,
-      "words": 1073,
+      "words": 1013,
       "cover": null,
-      "hash": "a137af9973751c68"
+      "hash": "8888c2f91953113a"
     },
     {
       "slug": "arch-linux-software-management",
@@ -302,9 +302,9 @@
       "summary": "Arch Linux 下通过 AUR、Chaotic-AUR、Flatpak、debtap 和 distrobox 实现拓展软件生态的方法。",
       "url": "/posts/arch-linux-software-management/",
       "reading_minutes": 1,
-      "words": 348,
+      "words": 377,
       "cover": null,
-      "hash": "5e64779c0d8f31ec"
+      "hash": "410f189f3658b4d4"
     },
     {
       "slug": "arch-linux-setup",
